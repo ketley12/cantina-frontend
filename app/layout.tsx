@@ -23,10 +23,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
+    
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+       <div>
+       
+          <a href="/pedidos" >Ir para Pedidos | </a>
+         
+          <a href="/produtos" >Ir para Podutos | </a> 
+          
+          <a href="/produtos" >Ir para Mensagens | </a> 
+        </div>
+       
         {children}
       </body>
     </html>
